@@ -1,0 +1,8 @@
+C:\Users\User\Downloads\MsterChef\bin\Debug\MsterChef.exe.config
+C:\Users\User\Downloads\MsterChef\bin\Debug\MsterChef.exe
+C:\Users\User\Downloads\MsterChef\bin\Debug\MsterChef.pdb
+C:\Users\User\Downloads\MsterChef\obj\Debug\MsterChef.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\MsterChef\obj\Debug\MsterChef.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\MsterChef\obj\Debug\MsterChef.exe
+C:\Users\User\Downloads\MsterChef\obj\Debug\MsterChef.pdb
+C:\Users\User\Downloads\MsterChef\obj\Debug\MsterChef.exe.config
